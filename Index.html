@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAB Intel | White-Label IT Solutions for US Agencies</title>
+    <meta name="description" content="Scale your agency with ZAB Intel's white-label IT solutions. SEO, web development, automation & media buying services at 70% below US rates.">
+    <meta name="keywords" content="white-label IT services, agency partnership, SEO outsourcing, web development, media buying, automation services">
+    <meta name="author" content="ZAB Intel">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="ZAB Intel | White-Label IT Solutions">
+    <meta property="og:description" content="Scale your agency with ZAB Intel's white-label IT services at 70% below US rates.">
+    <meta property="og:type" content="website">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourdomain.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤝</text></svg>">
+    
+    <style>
+        /* CSS Variables for consistent theming */
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #8b5cf6;
+            --accent: #06b6d4;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --light-gray: #e2e8f0;
+            --success: #10b981;
+            --border-radius: 8px;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: #f1f5f9;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--gray);
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            color: var(--primary-dark);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            margin-right: 15px;
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .btn-light {
+            background-color: white;
+            color: var(--primary);
+            padding: 15px 40px;
+            font-weight: 600;
+        }
+        
+        .btn-light:hover {
+            background-color: var(--light);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* Header */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+        }
+        
+        .logo span {
+            color: var(--primary);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 100px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        
+        .hero h1 span {
+            color: var(--primary);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+        
+        .hero-btns {
+            display: flex;
+            margin-top: 30px;
+        }
+        
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            gap: 20px;
+        }
+        
+        .stat-item {
+            background: white;
+            padding: 15px 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .stat-item h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        
+        .stat-item p {
+            font-size: 1rem;
+            color: var(--gray);
+            margin-bottom: 0;
+        }
+        
+        /* Services */
+        .services {
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #dbeafe 0%, #d0e1ff 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+            color: var(--primary);
+        }
+        
+        /* Tech Stack */
+        .tech-stack {
+            background-color: #f8fafc;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .tech-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .tech-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        /* Process */
+        .process {
+            background-color: white;
+        }
+        
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 50px;
+            position: relative;
+            gap: 20px;
+        }
+        
+        .step {
+            width: 100%;
+            max-width: 250px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            padding: 0 15px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border: 3px solid var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 0 auto 20px;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 4rem;
+            color: var(--light-gray);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            margin-top: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .client-info {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
+        
+        .client-info img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+            background-color: var(--light-gray);
+        }
+        
+        /* Case Studies */
+        .case-studies {
+            background-color: white;
+            padding: 80px 0;
+        }
+        
+        .case-study {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--primary);
+        }
+        
+        .case-study h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .results {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            margin-top: 20px;
+        }
+        
+        .results ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .results li {
+            margin-bottom: 8px;
+        }
+        
+        /* CTA */
+        .cta {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .cta h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* Consultation Section */
+        .consultation {
+            background-color: #f8fafc;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 70px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--primary);
+        }
+        
+        .footer-column p {
+            color: #94a3b8;
+            margin: 15px 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-text {
+                margin-bottom: 50px;
+            }
+            
+            .hero-btns {
+                justify-content: center;
+            }
+            
+            .stats {
+                justify-content: center;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .btn-outline {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <span>ZAB</span> Intel
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#tech">Tech Stack</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#testimonials">Results</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-primary" target="_blank">Partner With Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your White-Label <span>IT Partner</span> for Scalable Growth</h1>
+                    <p>Scale your agency with ZAB Intel's dedicated team of experts. Offer premium IT services to your clients without increasing overhead. Save up to 70% compared to US-based teams.</p>
+                    <div class="hero-btns">
+                        <a href="#services" class="btn btn-outline">Our Services</a>
+                        <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-primary" target="_blank">Get Started</a>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>70%+</h3>
+                            <p>Cost Savings</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>98%</h3>
+                            <p>Client Retention</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div style="background: linear-gradient(45deg, #2563eb, #8b5cf6); border-radius: 10px; padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.15);">
+                        <div style="background: white; border-radius: 8px; padding: 20px; text-align: left;">
+                            <h3 style="color: var(--dark); margin-bottom: 15px;">Agency Partnership Benefits</h3>
+                            <ul style="list-style: none; color: var(--gray);">
+                                <li style="padding: 8px 0; border-bottom: 1px solid var(--light-gray);">✅ No recruitment costs</li>
+                                <li style="padding: 8px 0; border-bottom: 1px solid var(--light-gray);">✅ 100% white-label delivery</li>
+                                <li style="padding: 8px 0; border-bottom: 1px solid var(--light-gray);">✅ US-based project management</li>
+                                <li style="padding: 8px 0;">✅ Flexible monthly plans</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>White-Label Services</h2>
+                <p>Expand your service offerings with ZAB Intel's expert team. All work is delivered under your brand with no attribution.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>SEO & Content Marketing</h3>
+                    <p>Comprehensive SEO strategies, keyword research, content creation, and link building to boost your clients' online visibility.</p>
+                    <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-outline" target="_blank">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites, e-commerce solutions, WordPress development, and ongoing maintenance with the latest technologies.</p>
+                    <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-outline" target="_blank">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>Marketing Automation</h3>
+                    <p>Implement and manage automation workflows, email campaigns, and CRM integrations to nurture leads and customers.</p>
+                    <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-outline" target="_blank">Get Started</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Media Buying</h3>
+                    <p>Strategic ad campaigns across Google, Facebook, Instagram, LinkedIn, and programmatic platforms for maximum ROI.</p>
+                    <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-outline" target="_blank">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="tech" class="tech-stack">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Technology Stack</h2>
+                <p>ZAB Intel leverages cutting-edge tools and platforms to deliver exceptional results for your clients</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">⚛️</div>
+                    <h3>Modern Frameworks</h3>
+                    <p>React, Vue, Angular, Node.js</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🔎</div>
+                    <h3>SEO Tools</h3>
+                    <p>Ahrefs, SEMrush, Moz, Screaming Frog</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📱</div>
+                    <h3>Ad Platforms</h3>
+                    <p>Google Ads, Facebook Ads, LinkedIn Ads</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🔄</div>
+                    <h3>Automation</h3>
+                    <p>Zapier, Make, HubSpot, ActiveCampaign</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">☁️</div>
+                    <h3>Cloud Services</h3>
+                    <p>AWS, Google Cloud, Azure, Cloudflare</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📊</div>
+                    <h3>Analytics</h3>
+                    <p>Google Analytics, Tableau, Looker Studio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Seamless Partnership Process</h2>
+                <p>ZAB Intel's structured approach ensures smooth collaboration and consistent results</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Discovery Call</h3>
+                    <p>We understand your agency's needs and client requirements</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Team Matching</h3>
+                    <p>We assign dedicated specialists based on your project needs</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Workflow Setup</h3>
+                    <p>Integration with your project management tools</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Delivery & Growth</h3>
+                    <p>Regular updates and white-label reports for your clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted by US Agencies</h2>
+                <p>Hear from agencies that have scaled their services with ZAB Intel's white-label solutions</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"ZAB Intel enabled us to take on 40% more clients without hiring additional staff. Their white-label SEO service is seamless and our clients love the results."</p>
+                        <div class="client-info">
+                            <div></div>
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, Digital Growth Agency</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The cost savings have been incredible - we're paying 70% less than local developers. More importantly, the quality of work has allowed us to raise our prices."</p>
+                        <div class="client-info">
+                            <div></div>
+                            <div>
+                                <h4>Michael Torres</h4>
+                                <p>CTO, TechSolutions Inc</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Their media buying team has consistently outperformed our in-house efforts. We've increased ROAS by 35% while reducing our management overhead."</p>
+                        <div class="client-info">
+                            <div></div>
+                            <div>
+                                <h4>Jennifer Lee</h4>
+                                <p>Marketing Director, Elevate Partners</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies">
+        <div class="container">
+            <div class="section-title">
+                <h2>White-Label Marketing Success Stories</h2>
+                <p>ZAB Intel partners with SaaS, eCommerce, and tech companies to deliver measurable growth through SEO, paid media, automation, and full-funnel sales solutions — all under your brand.</p>
+            </div>
+
+            <div class="case-study">
+                <h3>Databrain</h3>
+                <p><strong>The Challenge:</strong> Powerful data analytics platform, but struggling with predictable lead generation.</p>
+                <p><strong>Our Solution:</strong> Full SEO audit, LinkedIn Ads targeting decision-makers, and automated HubSpot workflows.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>+62% organic traffic</li>
+                        <li>3x trial sign-ups</li>
+                        <li>5 new enterprise accounts ($25K+ ARR each)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>ContentPro</h3>
+                <p><strong>The Challenge:</strong> Wanted global expansion but lacked localized marketing strategies.</p>
+                <p><strong>Our Solution:</strong> Multilingual SEO, targeted ads, and segmented onboarding funnels for different regions.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>+78% global traffic</li>
+                        <li>10 new agency partners</li>
+                        <li>35% lower CPA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>FinTrak Software</h3>
+                <p><strong>The Challenge:</strong> Strong industry reputation but poor inbound lead flow.</p>
+                <p><strong>Our Solution:</strong> CEO thought-leadership content, Google Ads for compliance keywords, and landing page redesigns.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>3x inbound demo requests</li>
+                        <li>$500K+ in sales pipeline</li>
+                        <li>CTR up 25%, CPC down 18%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>ShopSphere</h3>
+                <p><strong>The Challenge:</strong> Needed to increase sign-ups and reduce churn in a crowded market.</p>
+                <p><strong>Our Solution:</strong> SEO for competitive keywords, TikTok & Instagram ads, and onboarding automation.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>+52% merchant sign-ups</li>
+                        <li>Churn reduced by 18%</li>
+                        <li>1,200+ qualified leads</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>Insight Metrics</h3>
+                <p><strong>The Challenge:</strong> Unique analytics platform but not reaching CMOs effectively.</p>
+                <p><strong>Our Solution:</strong> ABM strategy, video case studies, and LinkedIn retargeting.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>+35% enterprise demos</li>
+                        <li>3 Fortune 500 clients ($1.2M ARR)</li>
+                        <li>Lead-to-close ratio up 28%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>Client360</h3>
+                <p><strong>The Challenge:</strong> Wanted more sign-ups without raising ad spend.</p>
+                <p><strong>Our Solution:</strong> Landing page UX improvements, SEO for niche CRM terms, upsell email sequences.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>Conversion rate doubled (2.8% → 5.6%)</li>
+                        <li>200+ organic high-intent leads</li>
+                        <li>+40% free-to-paid upgrades</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>HivePress</h3>
+                <p><strong>The Challenge:</strong> Wanted to boost plugin downloads and premium add-on sales.</p>
+                <p><strong>Our Solution:</strong> Long-tail SEO, tutorial videos, and Facebook retargeting ads.</p>
+                <div class="results">
+                    <strong>Results:</strong>
+                    <ul>
+                        <li>+70% plugin downloads</li>
+                        <li>$50K in upsells</li>
+                        <li>#1 ranking for 10+ keywords</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Scale Your Agency?</h2>
+            <p>Join 250+ agencies who have expanded their service offerings and increased profitability with ZAB Intel's white-label solutions.</p>
+            <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-light" target="_blank">Start Your Partnership Today</a>
+        </div>
+    </section>
+
+    <!-- Consultation -->
+    <section id="contact" class="consultation">
+        <div class="container">
+            <div class="section-title">
+                <h2>Request a Consultation</h2>
+                <p>Ready to discuss how ZAB Intel can help your agency grow? Book a free consultation today.</p>
+            </div>
+            <a href="https://calendly.com/sasr6/busniess-consultation" class="btn btn-primary" target="_blank">Schedule Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ZAB Intel</h3>
+                    <p>Your trusted white-label partner for digital services. Helping agencies scale since 2020.</p>
+                    <div class="social-icons">
+                        <a href="#"><span>📱</span></a>
+                        <a href="#"><span>💼</span></a>
+                        <a href="#"><span>🐦</span></a>
+                        <a href="#"><span>📸</span></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">White-Label SEO</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Marketing Automation</a></li>
+                        <li><a href="#services">Media Buying</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><span>📍</span> 123 Agency Lane, Suite 100, San Francisco, CA</p>
+                    <p><span>📞</span> +1 (800) 123-4567</p>
+                    <p><span>✉️</span> partnerships@zabintel.com</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Agency Growth Kit</a></li>
+                        <li><a href="#">Webinar: Scaling with White-Label</a></li>
+                        <li><a href="#">Partnership FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 ZAB Intel. All rights reserved. | Designed for Agency Growth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Simple animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Animate elements
+            const animElements = document.querySelectorAll('.service-card, .tech-card, .step, .testimonial-card, .case-study');
+            animElements.forEach(el => {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
